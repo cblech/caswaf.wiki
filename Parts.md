@@ -14,6 +14,8 @@ _Not implemented yet_
 
 ### Data Part
 
+The `class DataPart :public Part` does only hold dynamic data. It can't be cached by the client. Try to keep the DataParts as small as possible, to optimize loading times.
+
 ### Conditional part
 
 ### Text Part
