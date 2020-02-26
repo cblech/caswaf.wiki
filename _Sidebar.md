@@ -4,5 +4,5 @@ Yeah, amazing, I know.
 
 ***
 [[Home]]  
-[[├ What Ever|What Ever]]  
+[[├ Setup Guide|Setup Guide]]  
 [[└ Parts|Parts]]
