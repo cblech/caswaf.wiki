@@ -20,7 +20,9 @@ Caswaf is currently developed on Windows, but it **should** work on any platform
 There are two targets in the project, caswaf and projectBuilder. Caswaf is the actual web server, but you will probably find, that it doesn't compile. On the other hand the projectBuilder should compile right away. The purpose of the projectBuilder is to compile the html files and static resources into c++ files. 
 
 8. Enter your projects **root directory** and execute the projectBuilder.
-9. Now build and run the caswaf target.
-10. Open your web browser of your choice and navigate to `localhost`.
+9. Now build the caswaf target.
+10. Copy all files in `resources/static` in to the same folder, where the executable was build.
+11. Run the executable.
+12. Open your web browser of your choice and navigate to `localhost`.
 
 If you see a website, congratulations. If not, good luck...
